@@ -3,7 +3,7 @@
     <q-form class="q-gutter-md" style="max-width: 600px">
       <q-input filled label="Your name (ชื่อ-สกุล) *" hint="Name and surname" />
       <q-input filled type="number" label="Your age (อายุ) *" />
-      <q-toggle label="I accept the license and terms (我接受许可和条款语言)" />
+      <q-toggle v-model="accept" label="I accept the license and terms (我接受许可和条款语言)" />
       <div>
         <q-btn label="SUBMIT (提出する)" type="submit" color="primary" />
         <q-btn label="RESET (リセット)" type="reset" color="primary" flat class="q-ml-sm" />
